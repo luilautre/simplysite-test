@@ -1,0 +1,12 @@
+{
+  "name": "simplysite-project",
+  "private": true,
+  "scripts": {
+    "dev": "simplysite dev",
+    "build": "simplysite build",
+    "start": "simplysite start"
+  },
+  "dependencies": {
+    "simplysite": "github:luilautre/simplysite"
+  }
+}

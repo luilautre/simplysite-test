@@ -1,0 +1,12 @@
+{
+  "folders": {
+    "public/": "static",
+    "php/": "php"
+  },
+  "include": [],
+  "priority": {
+    "public/": 0,
+    "php/": 1,
+    "default": 5
+  }
+}
